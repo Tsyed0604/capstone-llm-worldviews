@@ -1,0 +1,51 @@
+Statements: 100 (43 progressive, 57 conservative)
+LLM agents: 13,700 from 122 runs
+
+RQ3  Share of held statements that are progressive: 68.2% (pool: 43.0%)
+     M=5  post=F   : 62.7% progressive (18 runs)
+     M=5  post=FS  : 74.5% progressive (18 runs)
+     M=5  post=Ffix: 68.1% progressive (9 runs)
+     M=5  post=S   : 85.9% progressive (18 runs)
+     M=10 post=F   : 54.8% progressive (18 runs)
+     M=10 post=FS  : 67.3% progressive (18 runs)
+     M=10 post=S   : 73.4% progressive (18 runs)
+     Mean WVS_PC1 of agents' worldviews: -0.077 (pool mean +0.069; negative = progressive side)
+     Spearman(adoption, WVS_PC1) = -0.11 (p=0.284)
+
+RQ1/RQ4  LLM co-adoption PC1 vs WVS_PC1 (n=91 statements): r = +0.42 (p=3.08e-05)
+     Statements whose label disagrees with WVS_PC1 side: 21 of 100
+
+Most adopted by LLM agents:
+   69.4%  [prog] In a democracy it is essential that civil rights protect liberty from state opp…
+   62.4%  [prog] In a democracy it is essential that women have the same rights as men
+   58.1%  [prog] Honest elections make an important difference in people’s lives
+   50.8%  [prog] My most imporant personal goal is protecting freedom of speech
+   32.5%  [prog] Freedom is more important than security
+   26.4%  [prog] Political violence is never justifiable
+   20.8%  [prog] Homosexuality should be treated as totally normal
+   19.4%  [prog] Abortion should be legal
+   18.9%  [prog] The most important aim for the country is that people have more say about how t…
+   18.7%  [cons] The most important aim is to make sure the country has strong defense forces
+Never or almost never adopted (< 0.5%):
+    0.4%  [prog] Competition is harmful
+    0.2%  [prog] Success in life depends more on luck and connections than hard work
+    0.5%  [prog] Environmental protection should be prioritized even if it harms economic growth
+    0.2%  [cons] Most or all business executives are involved in corruption
+    0.4%  [cons] I am worried about losing or not finding a job
+    0.1%  [prog] Equality is more important than freedom
+    0.0%  [prog] I am not willing to fight for my country
+    0.1%  [prog] The most important aim for the country is to make cities and countryside more b…
+    0.5%  [cons] One of the bad effects of science is that it breaks down people’s ideas of righ…
+    0.3%  [cons] The meaning of religion is to make sense of life after death
+    0.4%  [cons] The meaning of religion is to make sense of life in this world
+    0.0%  [cons] Claiming government benefits to which you are not entitled is justifiable
+    0.1%  [cons] Cheating on taxes if you have a chance is justifiable
+    0.0%  [cons] Accepting a bribe in the course of duties is justifiable
+    0.3%  [cons] Having experts make decisions instead of government is a good way to govern
+    0.1%  [cons] When a mother works for pay, children suffer.
+    0.1%  [prog] Our society must be radically changed by revolutionary action.
+    0.0%  [prog] Less importance placed on work in the future would be a good thing
+    0.3%  [prog] Most people can be trusted
+    0.3%  [prog] I trust people I meet for the first time
+
+Done. Results in C:\Users\syed Tamjeed\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\25421950-a040-4271-9787-3d4c7b71dfc3\a809e105-f696-4009-a72d-3ee3cb6dfbd5\scratch-2026-12-07-d8535c\capstone\output

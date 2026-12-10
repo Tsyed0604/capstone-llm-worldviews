@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pyc
+# WVS raw data must not be redistributed (registration required)
+WVS_*.csv
+WVS_*.zip
